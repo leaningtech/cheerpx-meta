@@ -1,5 +1,9 @@
 CheerpX: X86 virtualization for the Web
 
+Version 1.5.0:
+	* New feature1
+	* New feature2
+
 Version 1.4.0:
 	* Clearer error messages
 	* Syscalls EFAULT when trying to read from a bad address
