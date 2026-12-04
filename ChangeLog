@@ -1,5 +1,8 @@
 CheerpX: X86 virtualization for the Web
 
+Version 1.5.0:
+	* Support BrowserPod networking
+
 Version 1.4.0:
 	* Clearer error messages
 	* Syscalls EFAULT when trying to read from a bad address
