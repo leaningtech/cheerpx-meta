@@ -1,5 +1,8 @@
 CheerpX: X86 virtualization for the Web
 
+Version 1.5.1:
+	* Export new networking classes
+
 Version 1.5.0:
 	* Support BrowserPod networking
 
