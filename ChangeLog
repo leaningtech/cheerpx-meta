@@ -1,5 +1,8 @@
 CheerpX: X86 virtualization for the Web
 
+Version 1.5.2:
+	* Fix an IP corruption issue
+
 Version 1.5.1:
 	* Export new networking classes
 
