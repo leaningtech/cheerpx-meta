@@ -1,5 +1,8 @@
 CheerpX: X86 virtualization for the Web
 
+Version 1.5.4:
+	* Fix a miscompilation in the networking code
+
 Version 1.5.3:
 	* Fix an issue with Tailscale login
 
